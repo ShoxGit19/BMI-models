@@ -386,10 +386,7 @@ oid warninglar mavjud.
 
 ## 🔐 Demo kirish
 
-| Foydalanuvchi | Parol | Rol |
-|---|---|---|
-| `admin` | `admin123` | 👑 Administrator — barcha sahifalar |
-| `operator` | `operator123` | 👤 Operator — faqat o'qish |
+> Hisob ma'lumotlari xavfsizlik sababli README'dan olib tashlandi.
 
 > ⚠️ **Production'da** demo parollarni darhol o'zgartiring.
 
